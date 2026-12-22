@@ -274,6 +274,6 @@
   "widgets.tracks.style_font": "Шрифт",
   "widgets.tracks.style_edge": "Контур",
   "widgets.tracks.style_background": "Фон",
-  "widgets.tracks.style_font_fallback": "Нет нужных символов для «{language}». Используется Noto.",
+  "widgets.tracks.style_font_fallback": "Нет букв для «{language}». Шрифт Noto.",
   "widgets.tracks.style_font_fallback_note": "В выбранном шрифте нет символов языка «{language}». Они отображаются шрифтом Noto."
 }
