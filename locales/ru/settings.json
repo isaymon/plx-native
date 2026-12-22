@@ -397,7 +397,7 @@
   "settings.playback.intro_skip.copy": "Выключено скрывает кнопку пропуска. Вручную предлагает пропустить заставку. Автоматически пропускает через пять секунд, если не выбрать «Смотреть заставку». Сохраняется для этого профиля.",
   "settings.playback.credits_skip.copy": "Выключено скрывает кнопку пропуска титров. Вручную сохраняет текущие элементы управления. Автоматически пропускает через пять секунд, если не выбрать «Смотреть титры». Следующий эпизод и его отсчёт настраиваются отдельно.",
   "settings.playback.receiver_audio": "Звук на ресивер",
-  "settings.playback.receiver_audio.copy": "Прямое воспроизведение «Авто», движок «Стандартный». Ядро DTS 5.1 — ARC или оптика на webOS 5/6. eARC (DTS-HD MA/DTS:X, TrueHD/Atmos) — webOS 6 с root и earc_route. Смена аудиовыхода перезапускает воспроизведение.",
+  "settings.playback.receiver_audio.copy": "Прямое воспроизведение «Авто», движок «Стандартный». Ядро DTS 5.1 — ARC/оптика, webOS 5/6. eARC (DTS-HD MA/DTS:X, TrueHD/Atmos) — webOS 6, root и earc_route. Смена выхода перезапускает поток.",
   "settings.playback.receiver_audio.off": "Выкл.",
   "settings.playback.receiver_audio.core": "Ядро DTS 5.1",
   "settings.playback.receiver_audio.hbr": "HD-аудио по eARC",
